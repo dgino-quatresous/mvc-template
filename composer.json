@@ -1,0 +1,16 @@
+{
+    "name": "dgino/mvc-mini",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/",
+            "Core\\": "core/"
+        }
+    },
+    "authors": [
+        {
+            "name": "dgino-quatresous",
+            "email": "dgino.quatresous@laplateforme.io"
+        }
+    ],
+    "require": {}
+}
